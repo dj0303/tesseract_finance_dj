@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data_pipelines/vault/*.env
+data_pipelines/news_cache.json
+models/*.pkl
+data_pipelines/*.csv

@@ -1,0 +1,7 @@
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+scikit-learn>=1.4
+pydantic>=2.6
+xgboost>=2.0
+sentence-transformers>=2.6
